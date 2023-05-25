@@ -7,4 +7,4 @@ HACS
 TASMOTA
 
 
-HOMEMATIC
+[homematic Install](https://github.com/stefanbode/hahomematic/wiki/homematics-integration)
