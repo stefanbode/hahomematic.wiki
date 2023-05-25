@@ -1,0 +1,1 @@
+https://github.com/danielperna84/custom_homematic/wiki/Installation
